@@ -34,4 +34,4 @@ For developers of other plugin, the ManageSieve plugin offers the following hook
 * `vacation_reason_modify_on_mangesieve_store` (Modify a vacation notice's reason before the vacation notice is saved to ManageSieve)
 * `vacation_reason_html_modify_before_formedit` (Modify a vacation notice's HTML-formatted reason retrieved from ManageSieve before it is shown in the "out of office" settings form)
 
-These hooks were initially introduced for the [Structured Vacation Notice plugin]{https://github.com/audriga/roundcube-structured-vacation-notice}.
+These hooks were initially introduced for the [Structured Vacation Notice plugin](https://github.com/audriga/roundcube-structured-vacation-notice).
