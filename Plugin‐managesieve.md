@@ -22,8 +22,10 @@ Similar to vacation responses, a simplified user interface for creating email fo
 
 ### Out of Office settings
 ![oof_plain](https://github.com/audriga/roundcubemail/assets/6831033/cb0996d8-97ca-46f5-b94e-83f6b7efcfbb)
+Composing a plain text vacation response
 
 ![oof_html](https://github.com/audriga/roundcubemail/assets/6831033/eece6908-61f7-476e-85f4-8f661c64c8f4)
+Composing a HTML vacation response
 
 ## Hooks
 For developers of other plugin, the ManageSieve plugin offers the following hooks:
@@ -31,3 +33,5 @@ For developers of other plugin, the ManageSieve plugin offers the following hook
 * `vacation_form_advanced` (Modify and extend the "Advanced Section" of the "out of office" settings form)
 * `vacation_reason_modify_on_mangesieve_store` (Modify a vacation notice's reason before the vacation notice is saved to ManageSieve)
 * `vacation_reason_html_modify_before_formedit` (Modify a vacation notice's HTML-formatted reason retrieved from ManageSieve before it is shown in the "out of office" settings form)
+
+These hooks were initially introduced for the [Structured Vacation Notice plugin]{https://github.com/audriga/roundcube-structured-vacation-notice}.
